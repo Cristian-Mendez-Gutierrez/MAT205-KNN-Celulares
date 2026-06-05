@@ -5,7 +5,7 @@ Sistema de clasificación que predice a qué gama de mercado pertenece un celula
 K-Nearest Neighbors (KNN).
 
 > Proyecto académico — MAT205 | Universidad San Francisco Xavier de Chuquisaca  
-> Estudiante: Marco Antonio Sanchez Galarza
+> Estudiante: Cristian Mendez Gutierrez
 
 ---
 
