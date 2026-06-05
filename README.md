@@ -36,7 +36,6 @@ El sistema usa 7 atributos para clasificar:
 ```
 MAT205-KNN-Celulares/
 ├── knn_celulares.py    # Código principal del modelo
-├── CLAUDE.md           # Contexto del proyecto para Claude Code
 └── README.md           # Este archivo
 ```
 
